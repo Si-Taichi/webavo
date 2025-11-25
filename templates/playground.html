@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playground</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="/static/js/script.js" defer></script>
+</head>
+<body>
+
+{% include 'nav.html' %}
+<div class="upload-container">
+    <div class="section3" style="max-height: 35rem; min-height: 35rem;">
+        <h1>Upload Image</h1>
+        <label for="image-upload" class="image-upload-button">
+            <img src='/static/assets/img/upload-icon.png' alt="Upload Image" class="upload-icon">
+            <input type="file" id="image-upload" name="image" accept="image/*" class="image-upload-input">
+        </label>
+        <form method="POST" enctype="multipart/form-data" action="/playground">
+            <div class="image-container">
+                <img id="imagePreview" class="preview" src="#" alt="Image Preview" style="display: none;">
+            </div>
+        </form>
+    </div>
+
+    <div class="section4" style="max-height: 31rem; min-height: 31rem;">
+        <!-- Ripeness Stage Section -->
+        <div class="stage-container">
+            <h2 id="Ripeness-Stage">Ripeness Stage</h2>
+            <div class="stage-boxes">
+                <div id="boxUnripe" class="stage-box">Unripe</div>
+                <div id="boxRipe" class="stage-box">Ripe</div>
+                <div id="boxOverripe" class="stage-box">Overripe</div>
+                <div id="boxRot" class="stage-box">Rot</div>
+            </div>
+        </div>
+
+        <!-- Day Until Rot Section -->
+        <div>
+            <h3 id="Day-Until-Rot" style="margin: 0; padding: 0; font-size: x-large;">Day Until Rot</h>
+            <h3 id="Stage-Description" style="margin: 0; padding: 0; font-size: large; font-weight: 500;">Description</h>
+        </div>
+    </div>
+</div>
+
+<div style="text-align:center;">
+    <a href="/" class="btn">Back to Home</a>
+</div>
+
+</body>
+</html>

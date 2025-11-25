@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+{% include 'nav.html' %}
+
+<div class="section">
+    <div>
+        <h2>Introduction</h2>
+        <p>
+            Food waste is a major global challenge, with millions of tons of edible produce discarded annually. Avocados are particularly problematic—their thick skin makes it impossible to judge ripeness, leading to widespread waste.
+            The Avocado Ripeness Evaluator uses AI and advanced imaging to provide precise ripeness analysis in seconds. Designed for farmers, retailers, and consumers, it delivers laboratory-grade analysis through an intuitive interface.
+        </p>
+    </div>
+    <img src="/static/assets/img/Avocado5.png" style="width: 20%;">
+</div>
+
+<div class="section">
+    <div>
+        <h2>How it Works</h2>
+        <h3>The Intelligence Behind the Device</h3>
+        <p>Our system uses a 2D Convolutional Neural Network trained on 200 Hass avocados over 10 days. Dual cameras—Raspberry Pi Camera Module 3 for visible light and Module 3 NoIR for infrared—detect visual indicators invisible to the human eye.</p>
+        <h3>Simple Three-Step Process</h3>
+        <h4>Step 1: Place and Wait</h4>
+        <p>Position your avocado and wait 5 seconds for automatic detection.</p>
+        <h4>Step 2: Instant Capture</h4>
+        <p>Dual cameras capture high-resolution images across multiple spectral ranges.</p>
+        <h4>Step 3: AI Analysis and Results</h4>
+        <p>AI processes images in real-time, predicting ripeness level and days until spoilage.</p>
+    </div>
+    <img src="/static/assets/img/Avocado6.png" style="width: 25%;">
+</div>
+
+<div class="section">
+    <div>
+        <h2>Why Choose It?</h2>
+        
+        <div class="feature">
+            <h3>Scientific Precision</h3>
+            <p>AI-powered analysis provides objective assessments based on thousands of data points.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Reduce Waste, Save Money</h3>
+            <p>Optimize inventory management and reduce spoilage losses across the supply chain.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Lightning-Fast Results</h3>
+            <p>Get comprehensive ripeness data in just 5 seconds.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Designed for Everyone</h3>
+            <p>Intuitive interface suitable for farmers, retailers, and home cooks alike.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Proven Accuracy</h3>
+            <p>Trained on 200 avocados throughout their entire ripening cycle.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Sustainable Impact</h3>
+            <p>Reduces food waste from farm to table for a more sustainable food system.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Future-Ready Technology</h3>
+            <p>Built on cutting-edge AI with continuous improvements.</p>
+        </div>
+    </div>
+    <img src="/static/assets/img/Avocado4.png">
+</div>
+
+<div class="section2">
+    <h2>Hardware</h2>
+    <div class="elements-container">
+        <div class="element-section">
+            <h3>Raspberry PI 5 16GB</h3>
+            <div class="content">
+                <img src="/static/assets/img/RPI5.png">
+                <p>
+                    Quad-core ARM Cortex-A76 CPU with 16GB RAM handles AI and IoT tasks effortlessly. Features dual HDMI, USB-C power, PCIe support, and Gigabit Ethernet in a compact, energy-efficient form factor.
+                </p>
+            </div>
+        </div>
+        <div class="element-section">
+            <h3>Raspberry PI Cam 3</h3>
+            <div class="content">
+                <img src="/static/assets/img/RPICAM3.png" style="width: 185px; height: 185px">
+                <p>
+                    12MP sensor delivers crisp photos and 1080p video at 60fps. Ideal for robotics, security, AI vision, and time-lapse photography with compact design and flexible mounting.
+                </p>
+            </div>
+        </div>
+        <div class="element-section">
+            <h3>Raspberry PI Cam 3 NOIR</h3>
+            <div class="content">
+                <img src="/static/assets/img/RPICAM3NOIR.png" style="width: 185px; height: 185px">
+                <p>
+                    Monochrome version optimized for low-light and infrared imaging. Perfect for night photography, wildlife monitoring, and astrophotography with no IR filter for enhanced sensitivity.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section2">
+    <h2>Ripeness Chart</h2>
+    <img src="/static/assets/img/RIPENESSCHART.png" style="width: 95%;" alt="Avocado Ripeness Chart">
+</div>
+
+<div style="text-align:center; padding: 2rem;">
+    <a href="/" class="btn">Back to Home</a>
+    <a href="/playground" class="btn">To Playground</a>
+</div>
+
+</body>
+</html>
